@@ -19,4 +19,4 @@ Statistical and econometric report analyzing monthly net wage determinants in Et
 - **Firm size:** Negative coefficient in the regression, discussed in light of high turnover in large manufacturing firms.
 
 ## Repository Contents
-- `APP - rendu final (1).pdf` — Final report (in French).
+- `Wage Determinants in Ethiopia (2022).pdf` — Final report (in French).
